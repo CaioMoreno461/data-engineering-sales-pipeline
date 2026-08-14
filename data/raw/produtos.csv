@@ -1,0 +1,9 @@
+product_id,product_name,category,unit_price
+101,Notebook,Computadores,850.0
+102,Monitor,Monitores,220.0
+103,Teclado,Periféricos,65.0
+104,Mouse,Periféricos,35.0
+105,Headset,Áudio,80.0
+106,Webcam,Periféricos,55.0
+107,SSD,Armazenamento,95.0
+108,Cadeira Gamer,Mobiliário,250.0
