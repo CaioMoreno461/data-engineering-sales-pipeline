@@ -1,0 +1,128 @@
+# ==============================
+
+# Python
+
+# ==============================
+
+**pycache**/
+*.py[cod]
+*$py.class
+*.so
+
+# ==============================
+
+# Ambientes virtuais
+
+# ==============================
+
+.venv/
+venv/
+env/
+ENV/
+
+# ==============================
+
+# Jupyter Notebook
+
+# ==============================
+
+.ipynb_checkpoints/
+
+# ==============================
+
+# IDEs / Editores
+
+# ==============================
+
+.vscode/
+.idea/
+
+# ==============================
+
+# Sistema operacional
+
+# ==============================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+
+# Arquivos temporários
+
+# ==============================
+
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+
+# ==============================
+
+# Python / ferramentas
+
+# ==============================
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================
+
+# Build / distribuição
+
+# ==============================
+
+build/
+dist/
+*.egg-info/
+
+# ==============================
+
+# Variáveis de ambiente
+
+# ==============================
+
+.env
+.env.*
+!.env.example
+
+# ==============================
+
+# Dados locais muito grandes
+
+# ==============================
+
+# Caso futuramente os datasets fiquem grandes,
+
+# remova os comentários abaixo.
+
+#
+
+# data/raw/*
+
+# data/bronze/*
+
+# data/silver/*
+
+#
+
+# !data/raw/.gitkeep
+
+# !data/bronze/.gitkeep
+
+# !data/silver/.gitkeep
+
+# ==============================
+
+# Bancos locais
+
+# ==============================
+
+*.db
+*.sqlite
+*.sqlite3
